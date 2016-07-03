@@ -7,6 +7,8 @@ keyboard 이벤트를 등록하여 별 처리를 다 해보았지만 view animat
 
 # Source code
 ## Main Storyboard
+UI를 소스에서 추가하였기 때문에 별다른 설정은 없다.  
+
 
 ## SettingsViewController.swift
 여러 view 처리를 하는 클래스
